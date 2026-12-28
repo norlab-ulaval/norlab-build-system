@@ -1,3 +1,7 @@
+### AI agent
+/.junie/ai_artifact/*
+!/.junie/ai_artifact/reports/
+
 ### ROS template
 devel/
 logs/
